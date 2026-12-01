@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Nexora</string>
+    <string name="brand_tagline">Studio Photo Lab</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_guide">Specs</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_export">Export</string>
+    <string name="action_share">Share</string>
+    <string name="action_reset">Original</string>
+    <string name="action_enhance">Apply</string>
+    <string name="action_import_onnx">Import .onnx</string>
+    <string name="label_before">ORIGINAL</string>
+    <string name="label_after">ENHANCED</string>
+    <string name="identity_disclaimer">AI restoration reconstructs plausible facial details from learned priors and preserves natural expression where possible, but never guarantees exact identity preservation.</string>
+    <string name="non_ai_disclaimer">Transparent Mode: Traditional signal-processing filters are never disguised as AI.</string>
+</resources>

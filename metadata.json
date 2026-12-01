@@ -1,0 +1,6 @@
+{
+  "name": "Nexora",
+  "description": "Remini-inspired AI photo enhancement, super-resolution, and restoration studio with transparent model management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
